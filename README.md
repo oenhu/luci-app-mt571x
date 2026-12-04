@@ -100,8 +100,8 @@
    - **方式 A (LuCI 网页界面)**：登录路由器 Web 后台，进入 **系统** $\rightarrow$ **软件包** $\rightarrow$ 点击 **上传软件包**，选择 `.ipk` 并安装。
    - **方式 B (命令行)**：
      ```bash
-     scp luci-app-mt571x_1.0.0-1_all.ipk root@192.168.1.1:/tmp/
-     ssh root@192.168.1.1 "opkg install /tmp/luci-app-mt571x_1.0.0-1_all.ipk"
+     scp luci-app-mt571x_1.0.1-1_all.ipk root@192.168.1.1:/tmp/
+     ssh root@192.168.1.1 "opkg install /tmp/luci-app-mt571x_1.0.1-1_all.ipk"
      ```
 
 > **依赖提示**：本插件运行依赖 `jq` 与 `kmod-usb-serial-option` 内核模块。ImmortalWrt 固件通常已内置；若提示依赖缺失，请先执行：
@@ -148,7 +148,7 @@ make package/luci-app-mt571x/compile V=s
 ```bash
 python3 build_ipk.py
 ```
-执行后即在根目录生成 `luci-app-mt571x_1.0.0-1_all.ipk`。
+执行后即在根目录生成 `luci-app-mt571x_1.0.1-1_all.ipk`。
 
 ---
 
